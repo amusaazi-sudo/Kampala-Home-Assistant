@@ -4,7 +4,7 @@ An AI real estate agent that helps people find homes to rent or buy in and aroun
 You chat with it in plain language. It searches listings, works out what you can afford,
 looks up what is near an area using live map data, and remembers your preferences between visits.
 
-Built for **Turing College, Sprint 3: Building with AI Agents**, using **LangGraph**, **FastAPI** and **Next.js**.
+
 
 ---
 
@@ -204,7 +204,7 @@ Real-estate-agent/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/amusaazi-sudo/Kampala-Home-Assistant.git>
 cd Real-estate-agent
 ```
 
