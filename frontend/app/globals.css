@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest: #2f5d50;
+  --color-forest-dark: #234840;
+  --color-sage: #8fae9a;
+  --color-sage-light: #e8efe9;
+  --color-cream: #faf7f0;
+  --color-sand: #ebe4d6;
+  --color-terracotta: #c8643b;
+  --color-terracotta-light: #f7e4da;
+  --color-ink: #1f2a27;
+  --color-muted: #66706b;
+
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-fraunces);
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
